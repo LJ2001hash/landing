@@ -1,0 +1,40 @@
+/* === BOUTONS === */
+.bouton-principal {
+  background-color: #f0a500;
+  color: #111;
+  padding: 16px 32px;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  display: inline-block;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.2s;
+}
+
+.bouton-principal:hover {
+  background-color: #d4920a;
+}
+
+.bouton-secondaire {
+  background-color: transparent;
+  color: #f0a500;
+  padding: 14px 30px;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  display: inline-block;
+  text-decoration: none;
+  border: 2px solid #f0a500;
+  transition: all 0.2s;
+}
+
+.bouton-secondaire:hover {
+  background-color: #f0a500;
+  color: #111;
+}

@@ -1,0 +1,282 @@
+/* Import des polices Google */
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700;800&family=Merriweather:wght@300;400&display=swap");
+
+/* Import des fichiers composants */
+@import url("composants/avatar.css");
+@import url("composants/bandeau.css");
+@import url("composants/bouton.css");
+
+/* Règles générales */
+body {
+  font-family: 'Merriweather', serif;
+  font-size: 17px;
+  margin: 0;
+  background-color: #111;
+  color: #ddd;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Conteneur */
+.conteneur {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Barre de navigation */
+.navigation {
+  background-color: #0a0a0a;
+  padding: 18px 0;
+  border-bottom: 2px solid #f0a500;
+}
+
+.navigation .conteneur {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navigation .logo {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 800;
+  font-size: 26px;
+  color: white;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.navigation .logo span {
+  color: #f0a500;
+}
+
+.liens-navigation {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.liens-navigation a {
+  color: #999;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 15px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 700;
+  transition: color 0.2s;
+}
+
+.liens-navigation a:hover {
+  color: #f0a500;
+}
+
+/* Section étapes (fond sombre alterné) */
+.section-etapes {
+  padding: 90px 0;
+  background-color: #161616;
+  border-top: 1px solid #222;
+  border-bottom: 1px solid #222;
+}
+
+.section-etapes .titre-section {
+  font-size: 42px;
+  color: white;
+  margin-bottom: 8px;
+}
+
+.section-etapes .trait {
+  width: 60px;
+  height: 4px;
+  background-color: #f0a500;
+  margin-bottom: 56px;
+}
+
+.liste-etapes {
+  display: flex;
+  gap: 0;
+}
+
+.etape {
+  flex: 1;
+  padding: 0 40px 0 0;
+  border-right: 1px solid #2a2a2a;
+  margin-right: 40px;
+}
+
+.etape:last-child {
+  border-right: none;
+  margin-right: 0;
+  padding-right: 0;
+}
+
+.etape-numero {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 72px;
+  font-weight: 800;
+  color: #222;
+  line-height: 1;
+  margin-bottom: 12px;
+}
+
+.etape h3 {
+  font-size: 22px;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.etape p {
+  color: #777;
+  font-size: 15px;
+  line-height: 1.7;
+  font-weight: 300;
+}
+
+/* Section artisans */
+.section-artisans {
+  padding: 90px 0;
+  background-color: #111;
+}
+
+.titre-section {
+  font-size: 42px;
+  color: white;
+}
+
+.trait {
+  width: 60px;
+  height: 4px;
+  background-color: #f0a500;
+  margin-bottom: 16px;
+}
+
+.sous-titre-section {
+  color: #666;
+  font-size: 16px;
+  font-weight: 300;
+  margin-bottom: 56px;
+  max-width: 500px;
+  line-height: 1.7;
+}
+
+.grille-artisans {
+  display: flex;
+  gap: 2px;
+}
+
+.carte-artisan {
+  flex: 1;
+  background-color: #181818;
+  padding: 36px 28px;
+  border-top: 3px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.carte-artisan:hover {
+  border-top-color: #f0a500;
+}
+
+.photo-placeholder {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: #222;
+  border: 3px solid #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+/* 📁 Pour une vraie photo, remplace .photo-placeholder par :
+   <img src="images/artisan-1.jpg" alt="Nom" class="avatar"> */
+
+.carte-artisan h3 {
+  font-size: 22px;
+  color: white;
+  margin-bottom: 4px;
+}
+
+.metier {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 14px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #f0a500;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.note {
+  color: #f0a500;
+  font-size: 14px;
+  margin-bottom: 14px;
+  letter-spacing: 0.05em;
+}
+
+.carte-artisan p {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.6;
+  font-weight: 300;
+}
+
+/* Bandeau de réassurance */
+.bandeau-chiffres {
+  background-color: #f0a500;
+  padding: 48px 0;
+}
+
+.liste-chiffres {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  text-align: center;
+}
+
+.chiffre-item .nombre {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 52px;
+  font-weight: 800;
+  color: #111;
+  line-height: 1;
+  display: block;
+}
+
+.chiffre-item .legende {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 14px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #5a3d00;
+  font-weight: 700;
+}
+
+/* Pied de page */
+.pied-de-page {
+  background-color: #0a0a0a;
+  border-top: 2px solid #1a1a1a;
+  color: #444;
+  padding: 40px 0;
+  text-align: center;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 15px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.pied-de-page a {
+  color: #f0a500;
+}

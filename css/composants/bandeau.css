@@ -1,0 +1,37 @@
+/* === BANDEAU HERO === */
+.bandeau {
+  background-image:
+    linear-gradient(to right, rgba(10, 10, 10, 0.95) 40%, rgba(10, 10, 10, 0.4) 100%),
+    url("../../images/bandeau.jpg"); /* 📁 Photo d'atelier, d'artisan au travail, ou d'outils */
+  background-size: cover;
+  background-position: center;
+  padding: 130px 0;
+  text-align: left;
+}
+
+.bandeau h1 {
+  color: white;
+  font-size: 58px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  max-width: 580px;
+}
+
+.bandeau h1 span {
+  color: #f0a500;
+}
+
+.bandeau h2 {
+  color: #aaa;
+  font-size: 19px;
+  font-weight: 400;
+  margin-bottom: 40px;
+  max-width: 480px;
+  line-height: 1.6;
+}
+
+.bandeau-boutons {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
